@@ -1,0 +1,30 @@
+{
+  "case_id": "PA-2025-847291",
+  "patient": {
+    "name": "Margaret A. Johnson",
+    "date_of_birth": "1952-03-15",
+    "mrn": "847291"
+  },
+  "request": {
+    "procedure": "Robotic-Assisted Transbronchial Lung Biopsy",
+    "cpt_codes": [
+      "31629",
+      "31632",
+      "77012"
+    ],
+    "requested_date": "2025-12-10"
+  },
+  "clinical_summary": {
+    "finding": "Suspicious 18mm part-solid nodule in right upper lobe, posterior segment",
+    "nodule_size": "18 x 15 mm",
+    "lung_rads": "4B",
+    "suv_max": 4.2,
+    "fev1_percent": 62.0,
+    "dlco_percent": 58.0,
+    "coagulation_status": "Normal"
+  },
+  "recommendation": {
+    "status": "APPROVE",
+    "reason": "The patient has a highly suspicious peripheral lung nodule with high malignancy risk, and robotic-assisted transbronchial biopsy is medically necessary and appropriate given her COPD and completed workup."
+  }
+}
